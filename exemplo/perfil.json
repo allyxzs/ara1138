@@ -1,0 +1,8 @@
+{
+  "needs": ["low_vision", "glare", "contrast"],
+  "tasks": ["reading", "medication", "cooking", "stairs"],
+  "lighting": "dim",
+  "currentFontPt": 12,
+  "foreground": "#777777",
+  "background": "#FFFFFF"
+}
